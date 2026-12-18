@@ -5,7 +5,7 @@ import yaml
 
 
 def calculate(zone: str, weight: int) -> int:
-    if weight < 0:
+    if weight <= 0:
         raise ValueError("Weight must be positive")
     if weight > 30:
         raise ValueError("Maximum weight is 30 kg")
