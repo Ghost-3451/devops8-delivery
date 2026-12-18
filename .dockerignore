@@ -1,0 +1,7 @@
+*
+!Dockerfile
+!delivery.py
+!rates.yml
+!requirements.txt
+!tests/
+!tests/test_delivery.py

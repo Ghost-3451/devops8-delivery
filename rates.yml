@@ -1,0 +1,6 @@
+city:
+  base: 150
+  per_kg: 40
+region:
+  base: 300
+  per_kg: 70

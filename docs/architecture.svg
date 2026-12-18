@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="580" viewBox="0 0 1000 580" role="img" aria-labelledby="name">
+  <title id="name">Проверки и выпуск калькулятора доставки</title>
+  <rect width="1000" height="580" fill="white"/>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+      <path d="M0 0 L8 4 L0 8 Z" fill="black"/>
+    </marker>
+  </defs>
+  <g fill="none" stroke="black" stroke-width="2">
+    <rect x="25" y="20" width="385" height="84"/>
+    <rect x="550" y="20" width="425" height="84"/>
+    <rect x="25" y="153" width="950" height="132"/>
+    <path d="M500 320 L640 375 L500 430 L360 375 Z"/>
+    <rect x="25" y="465" width="450" height="96"/>
+    <rect x="525" y="465" width="450" height="96"/>
+    <g marker-end="url(#arrow)">
+      <path d="M410 62 H550"/>
+      <path d="M762 104 V153"/>
+      <path d="M500 285 V320"/>
+      <path d="M360 375 H250 V465"/>
+      <path d="M640 375 H750 V465"/>
+    </g>
+  </g>
+  <g font-family="Times New Roman, serif" font-size="24" fill="black" text-anchor="middle">
+    <g font-weight="bold">
+      <text x="217" y="55">GitHub · main</text>
+      <text x="762" y="55">Jenkins</text>
+      <text x="500" y="188">Проверки в Docker</text>
+      <text x="250" y="497">Выпуск заблокирован</text>
+      <text x="750" y="497">Выпуск разрешён</text>
+    </g>
+    <text x="217" y="85">Код, тесты, Jenkinsfile</text>
+    <text x="480" y="49">SCM</text>
+    <text x="762" y="85">Опрос Git и получение коммита</text>
+    <text x="500" y="227">Ruff → pip-audit → сборка проверяемого образа</text>
+    <text x="500" y="262">Модульные тесты → контрольный расчёт</text>
+    <text x="500" y="370">Все проверки</text>
+    <text x="500" y="397">пройдены?</text>
+    <text x="298" y="364">Нет</text>
+    <text x="700" y="364">Да</text>
+    <text x="250" y="536">Журнал ошибки, прежний stable</text>
+    <text x="750" y="536">Архив, тег версии и новый stable</text>
+  </g>
+</svg>
